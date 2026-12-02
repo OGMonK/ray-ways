@@ -1,0 +1,13 @@
+{
+  "name": "ray-ways",
+  "version": "1.0.0",
+  "description": "Story-point model routing for Claude Code subagents: Haiku for read-only lookups, Sonnet for small and medium code changes, Opus for breaking down large tasks and reviewing all subagent code.",
+  "author": {
+    "name": "OGMonK",
+    "url": "https://github.com/OGMonK"
+  },
+  "homepage": "https://github.com/OGMonK/ray-ways",
+  "repository": "https://github.com/OGMonK/ray-ways",
+  "license": "MIT",
+  "keywords": ["subagents", "model-routing", "story-points", "workflow", "code-review", "cost"]
+}
